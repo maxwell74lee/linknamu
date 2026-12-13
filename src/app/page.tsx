@@ -11,14 +11,14 @@ export default async function Home() {
   const hasCounts = Object.keys(counts).length > 0;
 
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-4 py-6">
+    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col px-6 py-8">
       <div className="flex justify-end">
         <ThemeToggle />
       </div>
-      <div className="mt-4">
+      <div className="mt-6">
         <Profile {...profile} />
       </div>
-      <ul className="mt-8 flex flex-col gap-3">
+      <ul className="mt-10 flex flex-col gap-4">
         {links.map((link) => (
           <li key={link.id}>
             <LinkCard link={link} count={hasCounts ? counts[link.id] ?? 0 : undefined} />
